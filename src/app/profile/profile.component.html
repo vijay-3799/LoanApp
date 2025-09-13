@@ -1,0 +1,21 @@
+<div class="profile-container">
+  <h2>My Profile</h2>
+
+  <form (ngSubmit)="updateProfile()">
+    <label>Full Name:</label>
+    <input type="text" [(ngModel)]="user.fullName" name="fullName" required />
+
+    <label>Email:</label>
+    <input type="email" [(ngModel)]="user.email" name="email" readonly />
+
+    <label>Phone:</label>
+    <input type="text" [(ngModel)]="user.phone" name="phone" />
+
+    <label>Address:</label>
+    <textarea [(ngModel)]="user.address" name="address"></textarea>
+
+    <button type="submit">Update Profile</button>
+  </form>
+
+  <button class="logout-btn" (click)="logout()">Logout</button>
+</div>

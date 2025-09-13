@@ -1,0 +1,25 @@
+<h2>Loan Status</h2>
+<table border="1">
+  <tr>
+    <th>ID</th>
+    <th>Full Name</th>
+    <th>Amount</th>
+    <th>Type</th>
+    <th>Duration</th>
+    
+    <th>Status</th>
+    <th>Action</th>
+  </tr>
+  <tr *ngFor="let loan of loans; let i = index">
+    <td>{{loan.id}}</td>
+    <td>{{loan.fullName}}</td>
+    <td>{{loan.amount}}</td>
+    <td>{{loan.type}}</td>
+    <td>{{loan.duration}}</td>
+    
+    <td>{{loan.status}}</td>
+    <td>
+      <button (click)="deleteLoan(i)">Delete</button>
+    </td>
+  </tr>
+</table>
